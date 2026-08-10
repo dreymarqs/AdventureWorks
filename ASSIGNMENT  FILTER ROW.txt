@@ -1,0 +1,5 @@
+ASSIGNMENT : FILTER ROW
+1.1. Road - 650 Black, 44
+1.2. Larry filter the table with ProductKey contained in Returns fact table
+
+2. Done
